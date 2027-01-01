@@ -1,12 +1,7 @@
 # Fequox
 
-<p align="center">
-  <strong>Intelligence meets innovation.</strong>
-</p>
-
-<p align="center">
-  Building the future with AI.
-</p>
+**Intelligence meets innovation.**  
+*Building the future with AI.*
 
 ---
 
@@ -36,7 +31,7 @@ The technology stack may evolve as the project develops. The focus remains on re
 
 ## Development
 
-<sub>Project status: **Under active development**</sub>
+**Project status: Under active development**
 
 Fequox is a work in progress. Some features may be incomplete, experimental, or not yet available.
 
@@ -44,13 +39,9 @@ Updates and improvements are being made as development continues.
 
 ## Creator
 
-**ErmakLabs**
-
+**ErmakLabs**  
 Created by Ermak.
 
 ---
 
-<p align="center">
-  <strong>Fequox</strong><br>
-  Building the future with AI.
-</p>
+**Fequox — Building the future with AI.**
